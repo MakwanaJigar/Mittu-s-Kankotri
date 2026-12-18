@@ -392,50 +392,6 @@
   })();
 
   /* =====================================================
-     RSVP
-     ===================================================== */
-  (() => {
-    const form = $('#rsvpForm');
-    const guestsField = $('.field--guests', form);
-    const out = $('output[name="guests"]', form);
-    const done = $('.rsvp__done', form);
-    let attend = 'yes', guests = 1;
-
-    $$('.choice__btn', form).forEach(b => b.addEventListener('click', () => {
-      attend = b.dataset.attend;
-      $$('.choice__btn', form).forEach(x => x.classList.toggle('is-on', x === b));
-      guestsField.classList.toggle('is-hidden', attend === 'no');
-    }));
-    $$('.stepper button', form).forEach(b => b.addEventListener('click', () => {
-      guests = Math.min(10, Math.max(1, guests + +b.dataset.step));
-      out.textContent = guests;
-    }));
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const name = form.elements.name;
-      if (!name.value.trim()) {
-        const f = name.closest('.field');
-        f.classList.remove('is-error'); void f.offsetWidth; f.classList.add('is-error');
-        name.focus();
-        toast('કૃપા કરી આપનું નામ લખો');
-        return;
-      }
-      const data = { name: name.value.trim(), phone: form.elements.phone.value.trim(), attend, guests: attend === 'yes' ? guests : 0, message: form.elements.message.value.trim(), at: new Date().toISOString() };
-      try {
-        const all = JSON.parse(localStorage.getItem('kankotri-rsvp') || '[]');
-        all.push(data);
-        localStorage.setItem('kankotri-rsvp', JSON.stringify(all));
-      } catch (_) { /* storage may be unavailable */ }
-      done.textContent = attend === 'yes'
-        ? `આભાર, ${data.name}! આપની પધરામણીની રાહ જોઈશું 💐`
-        : `આભાર, ${data.name}. આપની ખોટ સાલશે — આપના આશીર્વાદ સાથે છે 🌸`;
-      const r = form.getBoundingClientRect();
-      Petals.burst(r.left + r.width / 2, r.top + r.height * .8);
-      toast('આપનો જવાબ મળી ગયો');
-    });
-  })();
-
-  /* =====================================================
      Butterflies (blessing + finale)
      ===================================================== */
   // inlined so it also works when the page is opened straight from disk

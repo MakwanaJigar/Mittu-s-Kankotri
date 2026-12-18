@@ -13,8 +13,7 @@ A mobile-first, animated wedding invitation in plain HTML, CSS and JavaScript (n
 6. **The Celebrations**: event cards for Haldi, Mehendi, Sangeet and Wedding, each with an illustration and a map link.
 7. **Countdown**: "Our Forever", a live countdown in arched tiles.
 8. **Our Moments**: a photo carousel in an ornate green frame, with arrows, swipe, dots and thumbnails.
-9. **RSVP**: "Will You Join Us?" form (accept/decline, guests, message).
-10. **Thank you** card with "Send a blessing" (a butterfly flies up), then the garden finale with fluttering butterflies.
+9. **Thank you** card with "Send a blessing" (a butterfly flies up), then the garden finale with fluttering butterflies.
 
 The page also has falling rose petals, an auto-scroll mode (it waits at the scratch heart, and scratches it by itself if nobody does), a pause button, and a music toggle.
 
@@ -41,7 +40,7 @@ Opening `index.html` directly by double-clicking also works.
 ```
 index.html          all content (names, text, events, dates)
 style.css           layout, theme colours, responsive rules, CSS animations
-script.js           intro sequence, reveals, scratch card, countdown, gallery, RSVP, petals, auto-scroll, music
+script.js           intro sequence, reveals, scratch card, countdown, gallery, petals, auto-scroll, music
 assets/fonts/       self-hosted Great Vibes, Lora, Noto Serif Devanagari, Noto Serif Gujarati (+ fonts.css)
 assets/svg/         all artwork (original vector illustrations)
 assets/images/      put your real photos here
@@ -61,7 +60,6 @@ assets/audio/       put your music here (optional)
 
 ## Notes
 
-- **RSVP**: answers are saved in the guest's own browser (`localStorage`) and confirmed on screen. To collect them centrally, point the form's submit handler in `script.js` at a Google Form, Formspree or your own endpoint.
-- **Content source**: text, names, ceremonies and timings come from the printed card. The card gives no venue for Mandap Muhurat and Ras Garba, so none is shown for those two. It also has no RSVP deadline, so the RSVP section just says "આપની હાજરી જણાવશો". The countdown counts down to Hast Melap (28-01-2027, 7:30 pm IST).
+- **Content source**: text, names, ceremonies and timings come from the printed card. The card gives no venue for Mandap Muhurat and Ras Garba, so none is shown for those two. The countdown counts down to Hast Melap (28-01-2027, 7:30 pm IST).
 - **Reduced motion**: `prefers-reduced-motion` is respected, which turns animations off.
 - **Tested in Chromium** at 320×568, 375×812, 812×375 (landscape), 768×1024 and 1280×800: no horizontal scroll and no console errors.
