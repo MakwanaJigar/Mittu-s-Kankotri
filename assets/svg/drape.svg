@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 1000" preserveAspectRatio="xMinYMin meet">
+  <defs><linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#ecdcc0"/><stop offset=".45" stop-color="#fbf4e8"/><stop offset="1" stop-color="#e6d1ad"/></linearGradient>
+  <linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2c4"/><stop offset="1" stop-color="#d9bd8f"/></linearGradient></defs>
+  <path d="M0 0 L190 0 C150 210 92 430 74 525 C96 640 128 840 140 1000 L0 1000Z" fill="url(#d)" stroke="#e0caa4"/>
+  <path d="M40 0 C30 200 50 430 52 525 C60 650 70 850 60 1000" fill="none" stroke="#fffaf0" stroke-width="5" opacity=".85"/><path d="M80 0 C70 200 55 430 58 525 C72 650 86 850 82 1000" fill="none" stroke="#e2c9a2" stroke-width="3" opacity=".85"/><path d="M120 0 C110 200 60 430 64 525 C84 650 102 850 104 1000" fill="none" stroke="#fffaf0" stroke-width="5" opacity=".85"/><path d="M155 0 C145 200 65 430 70 525 C96 650 118 850 126 1000" fill="none" stroke="#e2c9a2" stroke-width="3" opacity=".85"/>
+  <g transform="translate(70 525)"><ellipse rx="34" ry="9" fill="url(#t)" stroke="#cfae7c"/><path d="M-4 6 Q-8 30 -2 44" stroke="#cfae7c" stroke-width="3" fill="none"/>
+  <path d="M-14 44 Q-2 36 10 44 L14 92 Q-2 100 -18 92Z" fill="url(#t)" stroke="#caa775"/><path d="M-12 56 L-14 92 M-6 54 L-6 96 M0 54 L2 96 M6 54 L8 94" stroke="#c19d6a" stroke-width="1"/></g>
+  </svg>

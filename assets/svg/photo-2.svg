@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c9a6"/><stop offset="1" stop-color="#a9c7d8"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="1.2"/></filter></defs>
+  <rect width="400" height="480" fill="url(#bg)"/><g filter="url(#soft)"><circle cx="290" cy="150" r="46" fill="#ffe2a8"/><path d="M0 260 H400 V480 H0Z" fill="#9fc0d0"/><path d="M0 290 Q100 280 200 292 T400 290" stroke="#d4e6ee" stroke-width="3" fill="none"/><path d="M90 380 H330 L300 420 H120Z" fill="#f4f1ec"/><path d="M60 100 q6 -6 12 0 q6 -6 12 0" stroke="#7d6f69" stroke-width="2" fill="none"/><path d="M110 100 q6 -6 12 0 q6 -6 12 0" stroke="#7d6f69" stroke-width="2" fill="none"/><path d="M330 100 q6 -6 12 0 q6 -6 12 0" stroke="#7d6f69" stroke-width="2" fill="none"/><path d="M360 100 q6 -6 12 0 q6 -6 12 0" stroke="#7d6f69" stroke-width="2" fill="none"/></g><g transform="translate(200 430) scale(1.6)">
+  <circle cx="-16" cy="-120" r="13" fill="#7a5844"/><path d="M-29 -118 Q-30 -94 -22 -86 L-10 -86 Q-4 -100 -4 -118Z" fill="#3a2a22"/>
+  <path d="M-32 -100 Q-16 -108 0 -100 L8 -40 Q30 -6 22 0 H-52 Q-58 -20 -36 -40Z" fill="#8fb6d8"/>
+  <circle cx="18" cy="-134" r="13" fill="#8a654f"/><path d="M5 -140 Q18 -154 31 -140 Q30 -132 26 -130 Q18 -142 8 -132Z" fill="#2c211b"/>
+  <path d="M2 -118 Q18 -124 34 -118 L38 -56 L30 0 H20 L18 -50 L12 0 H2 L0 -56Z" fill="#6f86a8"/></g></svg>
